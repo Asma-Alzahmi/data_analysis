@@ -7,6 +7,10 @@ Standalone notebooks exploring public datasets with Python, pandas, Altair, and 
 - `using altair.ipynb` - static Altair charts using airport and country datasets.
 - `movies.ipynb` - movie-rating, budget, revenue, runtime, interactive-selection, and animated visualizations.
 
+## Tableau dashboard
+
+Explore the interactive profit and returns dashboard on [Tableau Public](https://public.tableau.com/views/Ass2_17742562076320/ProfitReturns?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
+
 ## How to run
 
 1. Create a Python virtual environment.
